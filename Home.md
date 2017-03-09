@@ -1,3 +1,3 @@
-Welcome to the WorldWeb-XD wiki!
+Welcome to the WorldWeb-XD wiki! Here you -may- find anything useful regarding WWXD.
 
-This will be moderated by Super-Toad65.
+This will be moderated by Super-toad65.
